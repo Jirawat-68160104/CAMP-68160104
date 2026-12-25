@@ -25,6 +25,53 @@
 </head>
 
 <body>
+    <div class="text-end container mt-3">
+    <button type="button" class="btn btn-outline-secondary" id="themeToggle" onclick="toggleTheme()">
+        🌙 โหมดกลางคืน
+    </button>
+</div>
+
+<script>
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById("themeToggle");
+
+        if (html.getAttribute("data-bs-theme") === "dark") {
+            html.setAttribute("data-bs-theme", "light");
+            btn.textContent = "🌙 โหมดกลางคืน";
+        } else {
+            html.setAttribute("data-bs-theme", "dark");
+            btn.textContent = "☀️ โหมดกลางวัน";
+        }
+    }
+</script>
+
+    <script>
+        true ? console.log("true") : console.log("false");
+    </script>
+
+    <script>
+    function myclick() {
+        console.log("Click");
+        let myval1; // แก้จาก 1myval เป็น myval1
+    }
+</script>
+    <script>
+    console.log("1) '' + 1 + 0 =", "" + 1 + 0);
+    console.log("2) '' - 1 + 0 =", "" - 1 + 0);
+    console.log("3) true + false =", true + false);
+    console.log("4) 6 / '3' =", 6 / "3");
+    console.log("5) '2' * '3' =", "2" * "3");
+    console.log("6) 4 + 5 + 'px' =", 4 + 5 + "px");
+    console.log("7) '$' + 4 + 5 =", "$" + 4 + 5);
+    console.log("8) '4' - 2 =", "4" - 2);
+    console.log("9) '4px' - 2 =", "4px" - 2);
+    console.log("10) ' -9 ' + 5 =", " -9 " + 5);
+    console.log("11) ' -9 ' - 5 =", " -9 " - 5);
+    console.log("12) null + 1 =", null + 1);
+    console.log("13) undefined + 1 =", undefined + 1);
+    console.log("14) ' \\t \\n' - 2 =", " \t \n" - 2);
+</script>
     <div class="container mt-9">
         <div class="row">
             <div class="col-2"></div>
