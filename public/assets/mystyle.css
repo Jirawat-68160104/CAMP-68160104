@@ -8,17 +8,6 @@ border : 2px solid black;
 table {
     margin: 0 auto;
 }
-h1 {
-    padding: 15px;
-    border: 2px solid black;
-    text-align: center;
-    background-color : plum;
-    color : Maroon;
-}
-h1:hover {
-    color: chocolate!important;
-    background-color: #000066!important;
-}
 
 .col {
     padding: 5px;
